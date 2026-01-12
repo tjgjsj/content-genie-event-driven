@@ -1,0 +1,6 @@
+Meeting Date: Jan 12, 2026
+Topic: Project Apollo Launch
+
+The team met to discuss the launch timeline. Alice raised concerns about the database latency, stating it might crash under load. Bob argued that the cache layer would handle it. 
+
+Decision: We will delay the launch by 2 weeks to perform load testing. Marketing is unhappy but agrees quality is priority.
